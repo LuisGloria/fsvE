@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/lsys/Scripts/fsvE/fsvE7/src/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

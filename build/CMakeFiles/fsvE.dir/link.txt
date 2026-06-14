@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/fsvE.dir/link.d CMakeFiles/fsvE.dir/main.cpp.o CMakeFiles/fsvE.dir/filesystem.cpp.o CMakeFiles/fsvE.dir/metadata.cpp.o CMakeFiles/fsvE.dir/fileops.cpp.o -o fsvE  /usr/lib64/libraylib.so -L/usr/lib64 -lraylib

@@ -1,0 +1,3 @@
+/home/lsys/Scripts/fsvE/fsvE7/src/build/CMakeFiles/fsvE.dir
+/home/lsys/Scripts/fsvE/fsvE7/src/build/CMakeFiles/edit_cache.dir
+/home/lsys/Scripts/fsvE/fsvE7/src/build/CMakeFiles/rebuild_cache.dir
