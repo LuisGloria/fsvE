@@ -23,7 +23,7 @@ It *NEEDS* raylib installed!
 # Commands:
 
 ---
-Usage: ./fsvE [options]
+```Usage: ./fsvE [options]
 
 Options:
   --dir <path>               Directory to visualise (default: .)
@@ -52,4 +52,4 @@ Controls:
 Examples:
   ./fsvE --dir /home/user/foldername
   ./fsvE --dir / -arr
-  ./fsvE --dir ~ -arh -IBM
+  ./fsvE --dir ~ -arh -IBM```
